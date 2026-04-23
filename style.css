@@ -1,0 +1,392 @@
+*{  
+    padding: 0;  
+    margin: 0;  
+    border: 0;  
+    text-decoration: none;  
+}  
+     
+:focus,:active{outline: none;}  
+a:focus,a:active{outline: none;}  
+     
+nav,footer,header,aside{display: block;}  
+     
+:root{  
+    --boss: rgb(160, 160, 160);  
+    --colors: rgb(210, 198, 198);  
+  --font-family: "Poppins", sans-serif;
+  --second-family: "Prosto One", sans-serif;
+  --third-family: "Inter", sans-serif;
+}   
+     
+input,button,textarea{font-family:inherit;}  
+     
+input::-ms-clear{display: none;}  
+button{cursor: pointer;}  
+button::-moz-focus-inner {padding:0;border:0;}  
+a, a:visited{text-decoration: none;}  
+a:hover{text-decoration: none;}  
+ul li{list-style: none;}  
+img{vertical-align: top;}  
+     
+h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight: 400;}  
+     
+html{  
+    scroll-behavior: smooth;  
+}
+
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.first__section {
+    background-image: url(/images/wing-airplane-with-city-background\ 1.png);
+    height: 100vh;
+    
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 50px;
+    align-items: center;
+}
+.header__list {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: capitalize;
+    text-align: right;
+    color: #181818;
+    display: flex;
+    gap: 20px;
+}
+.header__box-register {
+    background: transparent;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    text-align: right;
+    color: #151515;
+    border-radius: 5px;
+    padding: 5px 24px 5px 24px;
+}
+.header__box-signin {
+    background: #656293;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    text-align: right;
+    color: #fff;
+    border-radius: 5px;
+    padding: 5px 24px 5px 24px;
+}
+.first__section-block {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+}
+.box {
+    margin-left: 80px;
+}
+.box__title {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 50px;
+    text-transform: capitalize;
+    color: #151515;
+    word-spacing: 20;
+}
+.box__span {
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #656293;
+    word-spacing: 20;
+}
+.box__btn {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    color: #151515;
+    background: transparent;
+    margin-top: 52px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.main {
+    margin-top: 50px;
+}
+.section-header {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 36px;
+    text-transform: capitalize;
+    text-align: center;
+    color: #000;
+}
+.section-block-1 {
+    padding: 50px 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 38px;
+}
+.section-block-1__img {
+    border-radius: 20px;
+    width: 550px;
+    height: auto;
+}
+.textbox-header {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 24px;
+    color: #000;
+}
+.textbox-text {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    letter-spacing: 0.02em;
+    text-align: justify;
+    color: rgba(21, 21, 21, 0.6);
+}
+.section-block-2 {
+    padding: 50px 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 38px;
+    flex-direction: row-reverse;
+}
+.section3 {
+    padding: 100px;
+}
+.section-box {
+    margin-top: 68px;
+    display: flex;
+    align-items: center;
+    gap: 37px;
+}
+.block1-art-1 {
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+    width: 300px;
+    height: 200px;
+    padding: 15px 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+.block1-art-1__image {
+    margin-top: 11px;
+}
+.block1-art-1__header {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    text-align: center;
+    color: #151515;
+    margin-top: 11px;
+}
+.block1-art-1__text {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: rgba(21, 21, 21, 0.6);
+    margin-top: 11px;
+}
+.section-block {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 69px;
+}
+.section4 {
+    margin-bottom: 68px;
+}
+.section-block__art {
+    padding: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+}
+.block-art__header {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+    color: #151515;
+    margin-top: 14px;
+}
+footer{
+    background: #656293;
+}
+.section6 {
+    text-align: center;
+    padding-bottom: 15px;
+}
+.section-image1 {
+    margin-top: 50px;
+}
+.section-textblock {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 30px;
+    padding-top: 17px;
+}
+.section-textblock__list {
+    display: flex;
+    align-items: center;
+}
+.textblock-list__li {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    text-transform: capitalize;
+    color: rgba(255, 255, 255, 0.7);
+    margin-left: 15px;
+}
+.section-textblock__text {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    text-transform: capitalize;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.7);
+}
+.section5 {
+    margin-bottom: 175px;
+}
+.art1 {
+    border-radius: 20px 0 0 20px;
+    width: 355px;
+    height: 530px;
+    background: #f5f5f5;
+    padding: 24px;
+}
+.art1-header {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 125%;
+    color: #151515;
+    margin-bottom: 32px;
+}
+.art1-textlow {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 22px;
+    color: #a9a9aa;
+    margin-bottom: 24px;
+}
+.art1-blocktick__punct {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.blocktick-image {
+    margin-bottom: 16px;
+}
+.blocktick-text {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    color: #151515;
+    margin-bottom: 16px;
+}
+.p {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    color: #151515;
+    margin-bottom: 24px;
+}
+.sp {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 125%;
+    color: #161616;
+}
+.choosebtn {
+    border-radius: 12px;
+    width: 352px;
+    height: 64px;
+    background: #656293;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 182%;
+    text-align: center;
+    color: #fff;
+}
+.art1-footer {
+    padding-top: 65px;
+    border-top: 1px dashed #a9a9aa;
+}
+.artbox {
+    margin-top: 105px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.art2 {
+    background: #656293;
+    border-radius: 20px;
+    width: 355px;
+    height: 530px;
+    padding: 24px;
+    margin-top: -40px;
+}
+.art2-header {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 125%;
+    color: #fff;
+    margin-bottom: 32px;
+}
+.blocktick-text2 {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    color: #fff;
+    margin-bottom: 16px;
+}
+.p2 {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    color: #fff;
+    margin-bottom: 16px;
+}
+.sp2 {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 125%;
+    color: #fff;
+}
+.choosebtn2 {
+    border-radius: 12px;
+    width: 352px;
+    height: 64px;
+    background: #fff;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 182%;
+    text-align: center;
+    color: #151515;
+}
+.art3 {
+    border-radius: 0 20px 20px 0;
+    width: 355px;
+    height: 530px;
+    background: #f5f5f5;
+    padding: 24px;
+}
